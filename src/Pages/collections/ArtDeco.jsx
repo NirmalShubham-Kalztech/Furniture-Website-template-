@@ -1,12 +1,12 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import artDeco1 from "../../assets/collections/collectionsArtDeco1.webp";
-import artDeco2 from "../../assets/collections/collectionsArtDeco2.webp";
-import artDeco3 from "../../assets/collections/collectionsArtDeco3.webp";
-import artDeco4 from "../../assets/collections/collectionsArtDeco4.webp";
-import artDeco5 from "../../assets/collections/collectionsArtDeco5.webp";
-import artDeco6 from "../../assets/collections/collectionsArtDeco6.webp";
-import artDeco7 from "../../assets/collections/collectionsArtDeco7.webp";
+import artDeco1 from "../../assets/collections/collectionsartdeco1.webp";
+import artDeco2 from "../../assets/collections/collectionsartdeco2.webp";
+import artDeco3 from "../../assets/collections/collectionsartdeco3.webp";
+import artDeco4 from "../../assets/collections/collectionsartdeco4.webp";
+import artDeco5 from "../../assets/collections/collectionsartdeco5.webp";
+import artDeco6 from "../../assets/collections/collectionsartdeco6.webp";
+import artDeco7 from "../../assets/collections/collectionsartdeco7.webp";
 
 // Example product data
 const products = [
